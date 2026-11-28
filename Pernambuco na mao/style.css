@@ -1,0 +1,333 @@
+:root {
+  --azul: #087ea4;
+  --azul-escuro: #123a50;
+  --areia: #f7f3e8;
+  --verde: #16866a;
+  --amarelo: #ffd166;
+  --texto: #263640;
+  --cinza: #667780;
+  --branco: #fff;
+  --sombra: 0 14px 38px rgba(18, 58, 80, .12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--areia);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: Georgia, serif;
+}
+
+.nav {
+  min-height: 72px;
+  max-width: 1150px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+.logo {
+  color: var(--azul-escuro);
+  font-size: 1.35rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--azul);
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.menu a {
+  color: var(--azul-escuro);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--branco);
+  background:
+    linear-gradient(rgba(8, 54, 75, .72), rgba(8, 126, 164, .48)),
+    url("images/praça do marco zero.jpg") center/cover;
+}
+
+.hero h1 {
+  margin: 14px 0;
+  font-size: clamp(2.8rem, 8vw, 5rem);
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  font-size: 1.2rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .15);
+  font-weight: bold;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.botao {
+  padding: 14px 26px;
+  border: 2px solid rgba(255, 255, 255, .55);
+  border-radius: 30px;
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.botao-principal {
+  border-color: var(--amarelo);
+  background: var(--amarelo);
+  color: #232323;
+}
+
+section {
+  padding: 82px 20px;
+}
+
+.titulo {
+  max-width: 680px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.titulo h2 {
+  margin-bottom: 10px;
+  color: var(--azul-escuro);
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+}
+
+.titulo p {
+  color: var(--cinza);
+}
+
+.grade,
+.roteiros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.card,
+.roteiro {
+  border-radius: 20px;
+  background: var(--branco);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+}
+
+.card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease, filter 0.35s ease;
+}
+
+.card:focus-within {
+  outline: 3px solid var(--azul);
+  outline-offset: 3px;
+}
+
+.card a:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.card img,
+.card-imagem {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-forte .card-imagem {
+  background: url("images/forte de pau amarelo1.webp") center/cover no-repeat;
+}
+
+.card-conteudo {
+  padding: 24px;
+}
+
+.credito-foto {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--cinza);
+  font-size: .75rem;
+}
+
+.categoria {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: rgba(22, 134, 106, .1);
+  color: var(--verde);
+  font-size: .75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card h3,
+.roteiro h3,
+.evento h3,
+.dicas h3 {
+  color: var(--azul-escuro);
+  margin-bottom: 8px;
+}
+
+.card p,
+.roteiro li,
+.dicas p {
+  color: var(--cinza);
+}
+
+.info {
+  margin: 14px 0;
+  color: var(--cinza);
+  font-size: .85rem;
+}
+
+.info-visita {
+  margin: 14px 0;
+  color: var(--cinza);
+  font-size: .9rem;
+}
+
+.info-visita p {
+  margin-bottom: 6px;
+}
+
+.info-visita a {
+  color: var(--azul);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link-card {
+  color: var(--azul);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.eventos {
+  background: var(--azul-escuro);
+  color: var(--branco);
+}
+
+.eventos .titulo h2,
+.eventos .titulo p {
+  color: var(--branco);
+}
+
+.evento {
+  padding: 24px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .1);
+}
+
+.evento strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--amarelo);
+  font-size: .8rem;
+  text-transform: uppercase;
+}
+
+.roteiro {
+  border-top: 5px solid var(--amarelo);
+  padding: 28px;
+}
+
+.roteiro li {
+  margin: 0 0 9px 20px;
+}
+
+.dicas {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px;
+  border-left: 6px solid var(--amarelo);
+  border-radius: 14px;
+  background: #fff8e1;
+}
+
+footer {
+  padding: 40px 20px;
+  background: #102f40;
+  color: rgba(255, 255, 255, .75);
+  text-align: center;
+}
+
+footer strong {
+  color: var(--branco);
+}
+
+@media (max-width: 720px) {
+  .nav {
+    flex-direction: column;
+  }
+
+  .menu {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    min-height: 560px;
+  }
+
+  section {
+    padding-block: 58px;
+  }
+
+  .grade,
+  .roteiros {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
